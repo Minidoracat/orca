@@ -38370,5 +38370,63 @@
     "back": "返回",
     "next": "下一步",
     "gotIt": "知道了"
+  },
+  "websites": {
+    "edit": "編輯網站…",
+    "unpin": "取消固定網站",
+    "pinAction": "固定網站…",
+    "address": {
+      "invalid": "請輸入網站位址，例如 linear.app。",
+      "blockedScheme": "只能固定網頁位址。這個位址的開頭是「{{scheme}}:」。",
+      "credentials": "請移除這個位址中的使用者名稱和密碼。",
+      "insecure": "這個位址不安全。",
+      "useHttps": "改用 https",
+      "duplicate": "{{name}} 已固定。",
+      "openIt": "開啟",
+      "label": "位址",
+      "placeholder": "貼上連結或輸入位址"
+    },
+    "fromHistory": "你造訪的網站",
+    "icon": "圖示",
+    "iconFromSite": "網站本身的圖示",
+    "iconLetter": "{{color}} 底色的字母",
+    "saveFailed": "無法儲存你固定的網站。請再試一次。",
+    "note": {
+      "local": "會在這台電腦上開啟。首次造訪後就會顯示其圖示。",
+      "unreached": "Orca 無法查詢這個網站。你仍然可以固定這個網站，但可能需要登入或連上你的 VPN 才能造訪。",
+      "signIn": "接下來，請在頁面上登入，或從其他瀏覽器匯入你的登入資訊。"
+    },
+    "editTitle": "編輯網站",
+    "pinTitle": "固定網站",
+    "pinDescription": "在每個工作區都能一鍵開啟任意網站。",
+    "name": "名稱",
+    "options": "選項",
+    "signedInAs": "登入資訊來源",
+    "defaultLogins": "你的瀏覽器分頁",
+    "openLinksIn": "新分頁連結的開啟位置",
+    "linksInOrca": "Orca 瀏覽器分頁",
+    "linksInSystem": "你的預設瀏覽器",
+    "save": "儲存",
+    "pin": "固定",
+    "signIn": {
+      "label": "登入說明",
+      "title": "保持登入 {{name}}。",
+      "onPage": "在下方頁面登入一次即可。",
+      "either": "在下方登入一次，或從其他瀏覽器匯入你的登入資訊。",
+      "import": "匯入登入資訊…",
+      "dismiss": "隱藏登入說明"
+    },
+    "backToPinned": "返回固定的頁面",
+    "pinThisInstead": "改為固定此頁面",
+    "linkCopied": "已複製連結",
+    "copyLink": "複製連結",
+    "limit": "最多可固定 {{count}} 個網站。請先取消固定一個。",
+    "unpinned": "已取消固定 {{name}}",
+    "undo": "復原",
+    "openedInTab": "已在瀏覽器分頁中開啟 {{host}}",
+    "rename": "重新命名",
+    "iconUpload": "上傳圖片…",
+    "iconCustom": "你的圖片",
+    "iconFailed": "無法使用該圖片。請改用 10 MB 以內的 PNG、JPEG、WebP、SVG 或 ICO 檔案。"
   }
 }

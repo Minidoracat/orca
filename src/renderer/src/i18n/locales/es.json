@@ -39089,5 +39089,63 @@
     "back": "Atrás",
     "next": "Siguiente",
     "gotIt": "Entendido"
+  },
+  "websites": {
+    "edit": "Editar sitio web…",
+    "unpin": "Desanclar sitio web",
+    "pinAction": "Fijar sitio web…",
+    "address": {
+      "invalid": "Introduce la dirección de un sitio web, como linear.app.",
+      "blockedScheme": "Solo se pueden fijar direcciones web. Esta empieza por “{{scheme}}:”.",
+      "credentials": "Quita el nombre de usuario y la contraseña de esta dirección.",
+      "insecure": "Esta dirección no es segura.",
+      "useHttps": "Usar https en su lugar",
+      "duplicate": "{{name}} ya está fijado.",
+      "openIt": "Abrir",
+      "label": "Dirección",
+      "placeholder": "Pega un enlace o escribe una dirección"
+    },
+    "fromHistory": "Sitios que visitas",
+    "icon": "Icono",
+    "iconFromSite": "El icono propio del sitio",
+    "iconLetter": "Letra sobre {{color}}",
+    "saveFailed": "No se pudieron guardar tus sitios web fijados. Vuelve a intentarlo.",
+    "note": {
+      "local": "Se abre en este equipo. Su icono aparece después de tu primera visita.",
+      "unreached": "Orca no pudo consultar este sitio. Aun así, puedes fijarlo: puede que tengas que iniciar sesión o usar tu VPN.",
+      "signIn": "A continuación, inicia sesión en la página o importa tus datos de inicio de sesión desde otro navegador."
+    },
+    "editTitle": "Editar sitio web",
+    "pinTitle": "Fijar un sitio web",
+    "pinDescription": "Ten cualquier sitio a un clic desde cualquier espacio de trabajo.",
+    "name": "Nombre",
+    "options": "Opciones",
+    "signedInAs": "Usar inicios de sesión de",
+    "defaultLogins": "Tus pestañas del navegador",
+    "openLinksIn": "Abrir los enlaces que requieren una pestaña nueva en",
+    "linksInOrca": "Una pestaña del navegador de Orca",
+    "linksInSystem": "Tu navegador predeterminado",
+    "save": "Guardar",
+    "pin": "Fijar",
+    "signIn": {
+      "label": "Ayuda para iniciar sesión",
+      "title": "Mantén la sesión iniciada en {{name}}.",
+      "onPage": "Inicia sesión una vez en la página de abajo.",
+      "either": "Inicia sesión una vez más abajo o importa tu inicio de sesión desde otro navegador.",
+      "import": "Importar inicio de sesión…",
+      "dismiss": "Ocultar ayuda para iniciar sesión"
+    },
+    "backToPinned": "Volver a la página fijada",
+    "pinThisInstead": "Fijar esta página en su lugar",
+    "linkCopied": "Enlace copiado",
+    "copyLink": "Copiar enlace",
+    "limit": "Puedes fijar hasta {{count}} sitios web. Desancla uno primero.",
+    "unpinned": "{{name}} desanclado",
+    "undo": "Deshacer",
+    "openedInTab": "{{host}} abierto en una pestaña del navegador",
+    "rename": "Renombrar",
+    "iconUpload": "Subir imagen…",
+    "iconCustom": "Tu imagen",
+    "iconFailed": "No se pudo usar esa imagen. Prueba con un archivo PNG, JPEG, WebP, SVG o ICO de hasta 10 MB."
   }
 }

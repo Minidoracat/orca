@@ -38385,5 +38385,63 @@
     "back": "Zurück",
     "next": "Weiter",
     "gotIt": "Verstanden"
+  },
+  "websites": {
+    "edit": "Website bearbeiten…",
+    "unpin": "Website lösen",
+    "pinAction": "Website anheften…",
+    "address": {
+      "invalid": "Eine Website-Adresse eingeben, z. B. linear.app.",
+      "blockedScheme": "Nur Webadressen können angeheftet werden. Diese beginnt mit „{{scheme}}:“.",
+      "credentials": "Benutzernamen und Passwort aus dieser Adresse entfernen.",
+      "insecure": "Diese Adresse ist nicht sicher.",
+      "useHttps": "Stattdessen https verwenden",
+      "duplicate": "{{name}} ist bereits angeheftet.",
+      "openIt": "Öffnen",
+      "label": "Adresse",
+      "placeholder": "Link einfügen oder Adresse eingeben"
+    },
+    "fromHistory": "Besuchte Websites",
+    "icon": "Symbol",
+    "iconFromSite": "Eigenes Symbol der Website",
+    "iconLetter": "Buchstabe auf {{color}}",
+    "saveFailed": "Angeheftete Websites konnten nicht gespeichert werden. Erneut versuchen.",
+    "note": {
+      "local": "Wird auf diesem Computer geöffnet. Das Symbol erscheint nach dem ersten Besuch.",
+      "unreached": "Orca konnte diese Website nicht abrufen. Anheften ist trotzdem möglich: Eventuell ist eine Anmeldung oder dein VPN erforderlich.",
+      "signIn": "Als Nächstes auf der Seite anmelden oder die Anmeldung aus einem anderen Browser importieren."
+    },
+    "editTitle": "Website bearbeiten",
+    "pinTitle": "Website anheften",
+    "pinDescription": "Jede Website bleibt von jedem Arbeitsbereich aus mit einem Klick erreichbar.",
+    "name": "Name",
+    "options": "Optionen",
+    "signedInAs": "Anmeldungen aus",
+    "defaultLogins": "Deine Browser-Tabs",
+    "openLinksIn": "Links für neue Tabs öffnen in",
+    "linksInOrca": "Ein Orca-Browser-Tab",
+    "linksInSystem": "Dein Standardbrowser",
+    "save": "Speichern",
+    "pin": "Anheften",
+    "signIn": {
+      "label": "Hilfe zur Anmeldung",
+      "title": "Bei {{name}} angemeldet bleiben.",
+      "onPage": "Einmalig auf der Seite unten anmelden.",
+      "either": "Einmalig unten anmelden oder die Anmeldung aus einem anderen Browser importieren.",
+      "import": "Anmeldung importieren…",
+      "dismiss": "Hilfe zur Anmeldung ausblenden"
+    },
+    "backToPinned": "Zurück zur angehefteten Seite",
+    "pinThisInstead": "Stattdessen diese Seite anheften",
+    "linkCopied": "Link kopiert",
+    "copyLink": "Link kopieren",
+    "limit": "Es können bis zu {{count}} Websites angeheftet werden. Zuerst die Anheftung einer Website aufheben.",
+    "unpinned": "Anheftung von {{name}} aufgehoben",
+    "undo": "Rückgängig machen",
+    "openedInTab": "{{host}} in einem Browser-Tab geöffnet",
+    "rename": "Umbenennen",
+    "iconUpload": "Bild hochladen…",
+    "iconCustom": "Dein Bild",
+    "iconFailed": "Das Bild konnte nicht verwendet werden. Eine PNG-, JPEG-, WebP-, SVG- oder ICO-Datei mit bis zu 10 MB ausprobieren."
   }
 }

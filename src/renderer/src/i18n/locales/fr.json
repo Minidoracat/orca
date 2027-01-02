@@ -39086,5 +39086,63 @@
     "back": "Retour",
     "next": "Suivant",
     "gotIt": "Compris"
+  },
+  "websites": {
+    "edit": "Modifier le site web…",
+    "unpin": "Désépingler le site web",
+    "pinAction": "Épingler un site web…",
+    "address": {
+      "invalid": "Saisissez l’adresse d’un site web, comme linear.app.",
+      "blockedScheme": "Seules les adresses web peuvent être épinglées. Celle-ci commence par « {{scheme}}: ».",
+      "credentials": "Retirez le nom d’utilisateur et le mot de passe de cette adresse.",
+      "insecure": "Cette adresse n’est pas sécurisée.",
+      "useHttps": "Utiliser https à la place",
+      "duplicate": "{{name}} est déjà épinglé.",
+      "openIt": "Ouvrir",
+      "label": "Adresse",
+      "placeholder": "Collez un lien ou tapez une adresse"
+    },
+    "fromHistory": "Sites que vous visitez",
+    "icon": "Icône",
+    "iconFromSite": "L’icône du site",
+    "iconLetter": "Lettre sur fond {{color}}",
+    "saveFailed": "Impossible d’enregistrer vos sites web épinglés. Réessayez.",
+    "note": {
+      "local": "S’ouvre sur cet ordinateur. Son icône apparaît après votre première visite.",
+      "unreached": "Orca n’a pas pu accéder à ce site. Vous pouvez quand même l’épingler : vous devrez peut-être vous connecter ou utiliser votre VPN.",
+      "signIn": "Ensuite, connectez-vous sur la page ou importez votre session depuis un autre navigateur."
+    },
+    "editTitle": "Modifier le site web",
+    "pinTitle": "Épingler un site web",
+    "pinDescription": "Gardez n’importe quel site à portée de clic, depuis chaque espace de travail.",
+    "name": "Nom",
+    "options": "Options",
+    "signedInAs": "Utiliser les identifiants de",
+    "defaultLogins": "Les onglets de votre navigateur",
+    "openLinksIn": "Ouvrir les liens qui s’ouvrent dans un nouvel onglet dans",
+    "linksInOrca": "Un onglet du navigateur Orca",
+    "linksInSystem": "Votre navigateur par défaut",
+    "save": "Enregistrer",
+    "pin": "Épingler",
+    "signIn": {
+      "label": "Aide à la connexion",
+      "title": "Restez connecté à {{name}}.",
+      "onPage": "Connectez-vous une fois sur la page ci-dessous.",
+      "either": "Connectez-vous une fois ci-dessous, ou importez votre connexion depuis un autre navigateur.",
+      "import": "Importer la connexion…",
+      "dismiss": "Masquer l’aide à la connexion"
+    },
+    "backToPinned": "Retour à la page épinglée",
+    "pinThisInstead": "Épingler cette page à la place",
+    "linkCopied": "Lien copié",
+    "copyLink": "Copier le lien",
+    "limit": "Vous pouvez épingler jusqu’à {{count}} sites web. Désépinglez-en un d’abord.",
+    "unpinned": "{{name}} désépinglé",
+    "undo": "Annuler",
+    "openedInTab": "{{host}} ouvert dans un onglet de navigateur",
+    "rename": "Renommer",
+    "iconUpload": "Importer une image…",
+    "iconCustom": "Votre image",
+    "iconFailed": "Impossible d’utiliser cette image. Essayez un fichier PNG, JPEG, WebP, SVG ou ICO de 10 Mo maximum."
   }
 }

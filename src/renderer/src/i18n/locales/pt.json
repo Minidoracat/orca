@@ -39105,5 +39105,63 @@
     "back": "Voltar",
     "next": "Próximo",
     "gotIt": "Entendi"
+  },
+  "websites": {
+    "edit": "Editar site…",
+    "unpin": "Desafixar site",
+    "pinAction": "Fixar site…",
+    "address": {
+      "invalid": "Digite o endereço de um site, como linear.app.",
+      "blockedScheme": "Só é possível fixar endereços da web. Este começa com “{{scheme}}:”.",
+      "credentials": "Remova o nome de usuário e a senha deste endereço.",
+      "insecure": "Este endereço não é seguro.",
+      "useHttps": "Usar https",
+      "duplicate": "{{name}} já está fixado.",
+      "openIt": "Abrir",
+      "label": "Endereço",
+      "placeholder": "Cole um link ou digite um endereço"
+    },
+    "fromHistory": "Sites que você visita",
+    "icon": "Ícone",
+    "iconFromSite": "O ícone do próprio site",
+    "iconLetter": "Letra sobre {{color}}",
+    "saveFailed": "Não foi possível salvar seus sites fixados. Tente novamente.",
+    "note": {
+      "local": "Abre neste computador. O ícone aparece após sua primeira visita.",
+      "unreached": "O Orca não conseguiu consultar este site. Você ainda pode fixá-lo: talvez ele exija login ou sua VPN.",
+      "signIn": "Em seguida, faça login na página ou importe seu login de outro navegador."
+    },
+    "editTitle": "Editar site",
+    "pinTitle": "Fixar um site",
+    "pinDescription": "Mantenha qualquer site a um clique de distância, em todos os espaços de trabalho.",
+    "name": "Nome",
+    "options": "Opções",
+    "signedInAs": "Usar logins de",
+    "defaultLogins": "Suas abas do navegador",
+    "openLinksIn": "Abrir links que abrem em nova aba em",
+    "linksInOrca": "Uma aba do navegador do Orca",
+    "linksInSystem": "Seu navegador padrão",
+    "save": "Salvar",
+    "pin": "Fixar",
+    "signIn": {
+      "label": "Ajuda para entrar",
+      "title": "Continue conectado a {{name}}.",
+      "onPage": "Entre uma vez na página abaixo.",
+      "either": "Entre uma vez abaixo ou importe seu login de outro navegador.",
+      "import": "Importar login…",
+      "dismiss": "Ocultar ajuda para entrar"
+    },
+    "backToPinned": "Voltar à página fixada",
+    "pinThisInstead": "Fixar esta página no lugar da anterior",
+    "linkCopied": "Link copiado",
+    "copyLink": "Copiar link",
+    "limit": "Você pode fixar até {{count}} sites. Desafixe um primeiro.",
+    "unpinned": "{{name}} desafixado",
+    "undo": "Desfazer",
+    "openedInTab": "{{host}} aberto em uma aba do navegador",
+    "rename": "Renomear",
+    "iconUpload": "Enviar imagem…",
+    "iconCustom": "Sua imagem",
+    "iconFailed": "Não foi possível usar essa imagem. Tente um arquivo PNG, JPEG, WebP, SVG ou ICO de até 10 MB."
   }
 }
