@@ -38335,5 +38335,17 @@
     "back": "戻る",
     "next": "次へ",
     "gotIt": "了解"
+  },
+  "websites": {
+    "unpinFromRail": "アプリレールからピン留めを解除",
+    "pinToRail": "アプリレールにピン留め",
+    "pinHost": "{{host}} をアプリレールにピン留め",
+    "pinHostDescription": "どのワークスペースからでも開けます",
+    "searchDescription": "ピン留め済みの Web サイト · {{address}}",
+    "addWebsite": "Web サイト…",
+    "groupTitle": "Web サイト",
+    "pinned": "{{name}} をピン留めしました",
+    "open": "オープン",
+    "editShort": "編集"
   }
 }

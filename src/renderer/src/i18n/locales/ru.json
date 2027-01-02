@@ -39788,5 +39788,17 @@
     "back": "Назад",
     "next": "Далее",
     "gotIt": "Понятно"
+  },
+  "websites": {
+    "unpinFromRail": "Открепить от панели приложения",
+    "pinToRail": "Закрепить на панели приложения",
+    "pinHost": "Закрепить {{host}} на панели приложения",
+    "pinHostDescription": "Открывайте из любого рабочего пространства",
+    "searchDescription": "Закреплённый сайт · {{address}}",
+    "addWebsite": "Сайт…",
+    "groupTitle": "Сайты",
+    "pinned": "Закреплено: {{name}}",
+    "open": "Открыть",
+    "editShort": "Изменить"
   }
 }
